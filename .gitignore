@@ -1,0 +1,12 @@
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log

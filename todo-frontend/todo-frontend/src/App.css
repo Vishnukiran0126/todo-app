@@ -1,0 +1,108 @@
+/* ---------- GLOBAL ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f7fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- MAIN APP ---------- */
+.app {
+  width: 550px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+/* ---------- FORM ---------- */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+/* ---------- TODO CARD ---------- */
+.todo {
+  margin-top: 12px;
+  padding: 14px;
+  background: #f9fafb;
+  border: 1px solid #ececec;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.todo:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.todo h3 {
+  margin: 0 0 6px;
+  color: #1f2937;
+}
+
+.todo p {
+  margin: 4px 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+/* ---------- STATUS COLORS ---------- */
+.active-status {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.done-status {
+  color: #6b7280;
+  text-decoration: line-through;
+  font-weight: bold;
+}
+
+/* ---------- ACTION BUTTONS ---------- */
+.todo button {
+  margin-top: 8px;
+  margin-right: 8px;
+  width: auto;
+  padding: 6px 10px;
+  font-size: 13px;
+}
